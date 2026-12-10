@@ -1,5 +1,22 @@
 # Reviewer packet — HC_4 project (August 2026)
 
+> **UPDATE 2026-12-10 — read this first.** Three concurrent 2026 preprints have
+> since appeared and are now reconciled in `prior_art.md` (see its "2026
+> COLLISION" section) and cited in both manuscripts: **Ni** (arXiv:2608.14217,
+> quartic HC₄ + deg Q ≤ 2 pivot, not JC₂), **Liu** (arXiv:2608.19112, Lorentzian
+> index-1; general quintic closed only via Witt-index-1, which fails over ℂ),
+> and **Adamus–Hajto** (arXiv:2610.36736, which SCOOPS the Lemma-R derivation
+> reformulation — now demoted, no priority claimed). The surviving, non-subsumed
+> contributions are: **(1)** Theorem G (dimension-free rigidity), **(2)** the
+> all-degree pivot ⟹ JC₂ localization over ℂ, **(3)** the degree-5 rank-3
+> pivot-free analysis over ℂ (generic case empty [char-0 certified]; one-family
+> tail [machine-modular, char-0 lift pending]). HC₄ itself remains OPEN and is
+> not claimed. The consolidated assembly plan + claim ledger + prior-art diff is
+> in `manuscript/SKELETON.md`. The single make-or-break open item is the
+> Theorem-G novelty check (zbMATH/MathSciNet MSC 53A15/35J96/14R15 + referee) —
+> a human step. Everything below predates this update; labels in §3–§7 still hold
+> except where `prior_art.md` demotes an item.
+
 For expert human referees. Everything referenced lives in
 `C:\Users\mouni\hc4\` (papers under `lit/`, exact certificates under
 `certificates/`, run each with `py <script>`; all are fail-closed asserts,

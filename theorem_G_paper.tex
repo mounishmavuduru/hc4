@@ -1388,7 +1388,31 @@ In degree five the localization has concrete bite: by
 Corollary~\ref{cor:deg5}, proving that every degree-$5$ potential with
 constant nonzero Hessian determinant admits a pivot would extend the
 companion's degree-$4$ theorem to degree $5$ unconditionally. We have
-not been able to do this.
+not been able to do this in general, but we can analyse it over $\C$.
+
+Normalising the weighted leading form of a rank-three pivot-free
+degree-five potential and reading the graded coefficients of
+$\det\Hess_4$, the generic stratum is \emph{empty}: a
+comprehensive-Gr\"obner computation over $\Q(c)$ in the free cubic
+coefficients $c$ returns the unit ideal, and the emptiness is certified by
+an explicit Nullstellensatz witness $\sum_i g_i J_i=1$ re-verified exactly
+(\texttt{verify\_paramcert.py}). The exceptional locus collapses to a
+single one-parameter survivor family, for which every rank-three solution
+is forced to carry an isotropic linear direction. This last step is at
+present certified only modularly (multi-prime; \texttt{\_iso\_power.py}),
+and its characteristic-zero lift is a finite but compute-heavy
+ideal-membership we have not completed; we therefore record the pivot-free
+degree-five rank-three case over $\C$ as \emph{machine-modular evidence of
+emptiness}, not a theorem.
+
+This is precisely the case left untouched by the concurrent Lorentzian
+analysis of Liu \cite{Liu}. His general quintic is settled through a
+singular-residual argument whose final branch (apex-free developable) is
+excluded only by the Witt-index-one hypothesis of signature $(3,1)$; over
+$\C$ (and over $\R$ in signature $(2,2)$) totally isotropic $2$-planes
+exist and that exclusion fails. His odd-degree essential-rank bound
+(Lemma~1.6) likewise needs index one, so rank-three leading forms --- the
+present case --- fall outside it.
 
 \section{Attribution}\label{sec:attribution}
 
@@ -1461,6 +1485,22 @@ both work under the standing hypothesis that this quantity does
 Theorem~\ref{thm:G} is precisely the complementary degenerate case,
 which is vacuous over $\R$ for definite Hessians, false for algebraic
 functions, and has bite only for polynomials over $\C$.
+\item\textbf{Concurrent 2026 work.} Three preprints appeared alongside
+this project. Ni \cite{Ni} proves $\HC_4$ in degree $\le4$ and a
+constant-direction result requiring $\deg Q\le2$ (bottoming out in
+$\HC_2$/$\HC_3$ over a function field, not $\JC_2$); it has no analogue of
+Theorem~\ref{thm:G}. Liu \cite{Liu} treats the index-one Lorentzian case
+(a complex Hesse-system rank criterion and the general quintic); his
+$\rho(f)=\langle\adj(\Hess f)\nabla f,\nabla f\rangle$ enters only as a
+local $n=2$ lemma, not as the dimension-free rigidity of
+Theorem~\ref{thm:G}, and his pivot and quintic conclusions use the
+Lorentzian hypothesis throughout (\S\ref{sec:remaining}). Adamus--Hajto
+\cite{AdamusHajto} establish the polynomial-in-partials / Nambu-derivation
+criterion for gradient Keller maps over $\C$ --- the circle reformulated in
+the companion \cite{companion} as its ``derivation reformulation'' --- for
+which we claim no priority. None of the three states Theorem~\ref{thm:G},
+the all-degree pivot localization, or the degree-five rank-three analysis
+of \S\ref{sec:remaining}.
 \end{itemize}
 
 \appendix
@@ -1619,6 +1659,13 @@ in Math. \textbf{211}, Springer, 2002, Ch.~V, \S2 and Ch.~VIII, \S5.
 and the four-variable Hessian conjecture: $\HC_4$ in degree at most
 four, and obstructions to the known counterexample mechanisms}, project
 manuscript (\texttt{main\_result.tex}), August 2026.
+\bibitem{Ni} Z.~Ni, \emph{The quartic Hessian conjecture in dimension
+four}, arXiv:2608.14217 (2026).
+\bibitem{Liu} H.~Liu, \emph{On the Hessian conjecture in Lorentzian
+signature: constant pivots and Hesse systems}, arXiv:2608.19112 (2026).
+\bibitem{AdamusHajto} E.~Adamus, Z.~Hajto, \emph{The Legendre potential
+and invertibility criteria for gradient Keller maps}, arXiv:2610.36736
+(2026).
 
 \end{thebibliography}
 
