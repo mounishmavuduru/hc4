@@ -186,3 +186,14 @@ honest ceiling is UNCHANGED: a web/arXiv sweep is not exhaustive; a zbMATH Open 
 MathSciNet search (MSC 53A15, 35J96, 14R15) and an expert referee remain the final
 gate before the novelty of Theorem G is asserted. This is a human step and is the
 single make-or-break item for the paper's headline.
+
+## OUTREACH LOG (validation emails)
+- 2026-12-10 SENT: Dr. Connor Mooney (UCI, Monge-Ampere) — mooneycr@uci.edu — awaiting reply.
+- 2026-12-10 SENT: Dr. John Loftin (Rutgers-Newark, affine spheres) — loftin@rutgers.edu.
+  - 2026-12-11 DECLINE: replied "I don't have any expertise in this particular problem. Good luck." Do NOT re-contact. No reply sent.
+- 2026-12-11 SENT (batch 2, natural-voice, theorem_G_paper.pdf attached):
+  - Prof. Arno van den Essen (Radboud, NL; JC-book author, active 2026) — essen@math.ru.nl
+  - Prof. David Wright (WashU, US, emeritus; JC / ideal-membership / formal inverse) — wright@wustl.edu
+  - Prof. Gene Freudenburg (W. Michigan, US; LND book) — gene.freudenburg@wmich.edu
+  - Prof. Zbigniew Jelonek (IMPAN, Poland; polynomial maps) — zjelonek@impan.pl
+  - DO-NOT-CONTACT: Wenhua Zhao (ISU) deceased 2023-12-23; the wzhao@ilstu.edu listing is stale. de Bondt: only a 2012 address found, unverified, not contacted.
